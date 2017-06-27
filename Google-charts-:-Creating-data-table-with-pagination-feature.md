@@ -2,13 +2,15 @@ Add JS dependency in head tag:
 
 ```
 <script src='https://www.google.com/jsapi'></script>
-``
+
+```
 
 HTML : 
 
 ```
 <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
 <div id="table_div"></div>
+
 ```
 
 JavaScript : 
@@ -41,3 +43,5 @@ JavaScript :
         pagingButtonsConfiguration: 'auto'});
       }
 ```
+
+jsfiddle : https://jsfiddle.net/wmqogfsu/
