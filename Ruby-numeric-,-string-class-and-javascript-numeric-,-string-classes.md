@@ -32,3 +32,29 @@ irb(main):027:0> (100.2).is_a? Numeric
 irb(main):028:0> (100*100).is_a? Numeric
 => true
 ```
+Simple way to check boolean : 
+```
+irb(main):041:0> b = true
+=> true
+irb(main):042:0> !!b == b
+=> true
+irb(main):043:0> b = 1
+=> 1
+irb(main):044:0> !!b == b
+=> false
+irb(main):045:0> b = 1.2
+=> 1.2
+irb(main):046:0> !!b == b
+=> false
+irb(main):047:0> b = 100*100
+=> 10000
+irb(main):048:0> !!b == b
+=> false
+```
+
+To check string : 
+
+```
+irb(main):029:0> ('100*100').is_a? String
+=> true
+```
