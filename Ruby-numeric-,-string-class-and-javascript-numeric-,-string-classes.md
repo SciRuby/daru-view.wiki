@@ -58,3 +58,15 @@ To check string :
 irb(main):029:0> ('100*100').is_a? String
 => true
 ```
+
+So we can automatically pass the type in google chart table by checking these ruby types  : 
+
+```
+        js type = "string", when v.is_a?(String)
+        js type = "number", when v.is_a?(Integer) || v.is_a?(Float) || v.is_a?(BigDecimal)
+        js type = "boolean", when v.is_a?(TrueClass) || v.is_a?(FalseClass)
+        js type = 'datetime', when v.is_a?(DateTime)  || v.is_a?(Time)
+        js type = 'time', when v.is_a?(DateTime)  || v.is_a?(Time)
+        js type == "date", when v.is_a?(Date)
+
+```
