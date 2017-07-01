@@ -11,7 +11,7 @@ daru-view comes into picture, this time , which can generate data tables and cha
 
 If you are using daru gem for analysing the data and want to visualise it, then it will be good if you have data-visualisation within daru and can plot it directly using DataFrame/Vector objects of daru. 
 
-daru-view will be helpful in plotting charts and tables directly from the `Daru::DataFrame` and `Daru::Vector` . daru-view using nyaplot, highcharts , google charts right now to plot the chart. So user can set the plotting library and get the chart accordingly. 
+daru-view will be helpful in plotting charts and tables directly from the `Daru::DataFrame` and `Daru::Vector` . daru-view using **nyaplot, highcharts , google charts** right now to plot the chart. So user can set the plotting library and get the chart accordingly. 
 
 Most of the plotting libraries doesn't provide the features of plotting charts in iruby notebook. They are defined only for web applications (mostly for Rails). But daru-view can plot charts in any ruby web application as well as iruby notebook. 
 
