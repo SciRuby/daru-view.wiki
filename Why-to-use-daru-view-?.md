@@ -15,4 +15,8 @@ daru-view will be helpful in plotting charts and tables directly from the `Daru:
 
 Most of the plotting libraries doesn't provide the features of plotting charts in iruby notebook. They are defined only for web applications (mostly for Rails). But daru-view can plot charts in any ruby web application as well as iruby notebook. 
 
-There are more features added into daru-view for the easy use.
+Google Chart tools is very useful in creating table, query, data analysis and plotting charts. Also Google chart will be updated frequently. `daru-view` uses the google chart library (once you set the `Daru::View.plotting_library = :googlecharts`). Using `Daru::View::Table` we can get the Google DataTable from the `Daru::DataFrame`, `Daru::Vector` and Arrays of data rows . We can directly use the Table to generate charts html code for web application and iruby notebook. 
+
+Data table original object can be accessed using `Daru::View::Table#table` and charts using `Daru::View::Plot#chart`. Functions for normal daru use; is added in `Daru::View::Plot#method_name`, `Daru::View::Table#method_name`. If you are experienced in original chart library functions (e.g. google::visualization::LineChart or HighCharts) you can sue those function in the `Daru::View::Plot#chart` (which is google chart object or highcharts object according to the chart library). Similar things for `Daru::View::Table#table`.
+
+There are more features added into daru-view for the easy use. 
