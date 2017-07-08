@@ -1,5 +1,7 @@
 Some tested data : https://github.com/Shekharrajak/datatables-sample-daru
+
 Live demo : https://shekharrajak.github.io/datatables-sample-daru/
+
 
 When you run this links : https://shekharrajak.github.io/datatables-sample-daru/server_side/static.html , it will just load the entire data into browser so it takes too much time and your browser crashes. 
 
