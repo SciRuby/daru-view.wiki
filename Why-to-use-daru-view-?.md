@@ -4,7 +4,7 @@ daru-view is plugin gem for [daru](https://github.com/SciRuby/daru) (daru (Data 
 
 If we want to plot charts in webpages (mostly we will be working on Rails/Sinatra/Nanoc ruby frameworks), then daru plotting system don't provide that functions. Also we want a better plotting system that can generate most of the charts and more interactive.  
 
-daru-view comes into picture, this time , which can generate data tables and charts in iruby notebook as well as webpages. It can work smoothly in Rails/Sinatra/Nanoc web frameworks and I hope it can work in other ruby frameworks as well, since daru-view is generating the html code and javascript code for the chart, which is basic need of the webpage.
+daru-view comes into picture, which can generate data tables and charts in iruby notebook as well as in webpages. It can work smoothly in Rails/Sinatra/Nanoc web frameworks and I hope it can work in other ruby frameworks as well, because daru-view is generating the html code and javascript code for the chart, which is basic need of the webpage.
 
 
 ## Why not use the plotting libraries directly? 
