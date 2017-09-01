@@ -33,3 +33,7 @@ Above line will load the dependent js for the library on that layout file. You c
 daru-view `Plot` and `Table` can take one of the option `adapter`, which will set the adapter for the particular object of these class.
 
 **Note:** Since we know that setting library (say A) load the dependent JS of the only library (A). So if user have to take care of dependent js files that are loaded in the webpage or iruby notebook. If the js file of the particular library is not loaded then must load it as well using the above concept.
+
+### Why [Composite design pattern](https://en.wikipedia.org/wiki/Composite_pattern) :
+
+* Define common objects and use it for defining composite objects.
