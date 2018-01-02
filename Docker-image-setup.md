@@ -50,6 +50,14 @@ RUN pip install --upgrade pip && pip install jupyter
 # version.
 #    Beginning with IPython 6.0, Python 3.3 and above is required.
 
+# for gem install iruby
+# (dependencies are under daru/view/spec/dummy_iruby/Gemfile)
+RUN apt-get update && apt-get -y install autoconf
+
+# note : for iruby notebook we must have libtool and autoconf installed.
+# we can check them using `libtool -V` and `autoconf -V` ,
+# `automake --version`.
+
 ```
 -------------
 
