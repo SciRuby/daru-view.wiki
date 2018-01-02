@@ -1,6 +1,6 @@
 # Contributing guide
 
-## Beginners have to setup 
+## Beginners have to setup (for linux)
 
 ```
 
