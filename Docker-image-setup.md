@@ -27,6 +27,29 @@ RUN gem install bundler
 # install ruby gem daru-view and it's dependencies
 RUN gem install daru-view
 
+# to install jupter notebook to run iruby notebook
+#  - install python
+#     a) to install 2.7 and pip
+# RUN apt-get update && apt-get -y install python2.7 python-pip python-dev
+#     b) to install 3.6 and pip
+RUN apt-get update && apt-get -y install software-properties-common
+RUN apt-get update && add-apt-repository ppa:jonathonf/python-3.6
+RUN apt-get update && apt-get -y install python3.6 python-pip python-dev
+
+#  - check versions: python --version && pip --version
+
+#  - installing ipython notebook
+RUN apt-get update && apt-get -y install ipython ipython-notebook
+#     Now we can move on to installing Jupyter Notebook
+RUN pip install --upgrade pip && pip install jupyter
+
+# now we can run jupyter notebook using command : `jupyter notebook`.
+
+# note:   IPython 6.0+ does not support Python 2.6, 2.7, 3.0, 3.1, or 3.2.
+#    When using Python 2.7, please install IPython 5.x LTS Long Term Support
+# version.
+#    Beginning with IPython 6.0, Python 3.3 and above is required.
+
 ```
 -------------
 
