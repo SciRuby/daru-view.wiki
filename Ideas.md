@@ -10,3 +10,15 @@ is important for us to extend `google_visualr` gems code in `daru-view`, i.e. ad
 * Similarly Highcharts js are updated in official site and more features are added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (need to see new features that can be used in daru-view)
 
 * Google chart JS and highcharts js must be updated whenever user want. These dependent js files are updated in the official links. Refer : https://github.com/SciRuby/daru-view/issues/47
+
+* To make `daru-view` workable offline, it is loading the JS files in iruby notebook and web application. But when yousee the html source code, you see bunch of lines at the page because of js. We must have something like this 
+
+```
+//= require daru-view/highcharts/highcharts
+//= require daru-view/highcharts/highcharts-more
+//= require daru-view/highcharts/highstock
+//= require daru-view/googlecharts
+
+```
+
+to load js files. 
