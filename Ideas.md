@@ -1,6 +1,6 @@
 **Read about [daru-view](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view) here, before reading this.**
 
-One of the good feature `daru-view` provide is, we can use all the function/methods plotting tool already have by accessing 
+One of the good feature `daru-view` provide is, we can use all the function/methods, that plotting tool already have; by accessing 
 chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actual access the 
 features present in [Google charts JS](https://google-developers.appspot.com/chart/interactive/docs/gallery), [HighCharts](https://www.highcharts.com/demo). Since google charts have more features now and developers are keep updating it. It 
 is important for us to extend these gems code in `daru-view`, i.e. adding more methods in `daru/view/adapter/googlechart` and extend the features from the google chart js directly. 
