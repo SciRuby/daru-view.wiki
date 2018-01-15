@@ -33,3 +33,5 @@ s 1.8.1. Try installing it with `gem install nokogiri -v 1.8.1` and then running
         nokogiri requires Ruby version < 2.5, >= 2.2. The current ruby version i
 s 2.5.0.
 ```
+
+**Fixing this error :** Installing Ruby 2.4 version in windows and running `gem install daru-view` fix this issue.
