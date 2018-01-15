@@ -21,4 +21,4 @@ is important for us to extend `google_visualr` gems code in `daru-view`, i.e. ad
 
 ```
 
-to load js files. 
+to load js files.  Refer : https://github.com/SciRuby/daru-view/issues/24#issuecomment-319287696
