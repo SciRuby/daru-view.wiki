@@ -1,4 +1,4 @@
-**Read about [daru-view](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view) here, before reading this.**
+**Read about [daru-view here](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view) , before reading this.**
 
 One of the good feature `daru-view` provide is, we can use all the function/methods, that plotting tool already have; by accessing 
 chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actual access the 
