@@ -7,13 +7,14 @@ features present in [Google charts JS](https://google-developers.appspot.com/cha
 #### Google charts tool 
 
 * Since google charts have more features now and developers are keep updating it. It 
-is important for us to extend `google_visualr` gems code in `daru-view`, i.e. adding more methods in `daru/view/adapter/googlechart` and use the features from the google chart js directly. (need to see new features that can be used in daru-view)
+is important for us to extend `google_visualr` gems code in `daru-view`, i.e. adding more methods in `daru/view/adapter/googlechart` and use the features from the google chart js directly. (I am searching new features that can be used in daru-view)
+
+* [DataView](https://developers.google.com/chart/interactive/docs/reference#DataView), [ChartWrapper class](https://developers.google.com/chart/interactive/docs/reference#chartwrapper-class), [ChartEditor class](https://developers.google.com/chart/interactive/docs/reference#charteditor-class); need to be implemented in daru/view/adapter/googlecharts.
 
 
 #### HighCharts 
 
-* Similarly Highcharts js are updated in official site and more features are added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (need to see new features that can be used in daru-view)
-
+* Similarly Highcharts js are updated in official site and more features are added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (need to see new features that can be used in daru-view) 
 #### Updating js files 
 
 * Google chart JS and highcharts js must be updated whenever user want. These dependent js files are updated in the official links. Refer : https://github.com/SciRuby/daru-view/issues/47
