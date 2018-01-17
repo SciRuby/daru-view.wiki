@@ -52,6 +52,7 @@ I am not expecting changes in dependent gems, since our requirement is to make i
 
 1. https://github.com/SciRuby/daru-view/issues/67
 2. https://github.com/SciRuby/daru-view/issues/66
+3. There are many examples present in GoogleCharts and HighCharts site, that need to be present in spec/dummy_iruby examples. More examples will lead us to know more features and bugs present if any.
 
 --------------------------------
 
