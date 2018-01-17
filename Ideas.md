@@ -52,3 +52,9 @@ I am not expecting changes in dependent gems, since our requirement is to make i
 
 1. https://github.com/SciRuby/daru-view/issues/67
 2. https://github.com/SciRuby/daru-view/issues/66
+
+--------------------------------
+
+#### Questions 
+
+* Can we create advance charts [like this](https://www.highcharts.com/blog/snippets/chart-activity-gauges-like-apple-watch/)  by extending the daru-view/highcharts code (i.e. creating methods. How will the data will be send? How those options will be set to modify the charts?)  
