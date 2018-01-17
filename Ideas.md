@@ -15,6 +15,11 @@ is important for us to extend `google_visualr` gems code in `daru-view`, i.e. ad
 #### HighCharts 
 
 * Similarly Highcharts js are updated in official site and more features are added. So we must keep updating our daru-view gem adapter/highcharts; i.e. extend the [lazy_high_charts](https://github.com/michelson/lazy_high_charts/) code in daru-view.  (need to see new features that can be used in daru-view) 
+
+* Currently `daru-view` is just using Highcharts JS but we can use more features using [HighMap](https://www.highcharts.com/maps/demo) and [HighStock](https://www.highcharts.com/stock/). Implementation of these features in daru/view/adapter/highcharts will be very useful. Also it will be usable offline. (Since in daru-view
+Highcharts adapter can be used fully offline)
+
+
 #### Updating js files 
 
 * Google chart JS and highcharts js must be updated whenever user want. These dependent js files are updated in the official links. Refer : https://github.com/SciRuby/daru-view/issues/47
