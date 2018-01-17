@@ -41,4 +41,6 @@ to load js files.  Refer : https://github.com/SciRuby/daru-view/issues/24#issuec
 
 **Note:**
 
-Contributor may need to understand the codebase of `nyaplot`, `googlevisualr`, `lazy_highcharts`, `daru-data_tables` to extend the feature. May be in near future we will remove these dependent gem(by adding all our required code into daru-view only) and use only daru-view code.
+Contributor may need to understand the codebase of `nyaplot`, `googlevisualr`, `lazy_highcharts`, `daru-data_tables` to extend the feature. May be in near future we will remove these dependent gem(by adding all our required code into daru-view only) and use only daru-view code. 
+
+I am not expecting changes in dependent gems, since our requirement is to make it usable with `daru` gem and in iruby notebook as well as ruby web applications.
