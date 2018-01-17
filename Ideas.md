@@ -21,6 +21,7 @@ Highcharts adapter can be used fully offline)
 
 There are many examples present on the Highcharts -> HighStock site and some advance examples in blog as well ([like this](https://www.highcharts.com/blog/post/5-steps-to-create-an-effective-data-visualization/)).
 
+* Custom styling CSS in HighCharts. Refer : https://www.highcharts.com/docs/chart-design-and-style/style-by-css  
 
 #### Updating js files 
 
