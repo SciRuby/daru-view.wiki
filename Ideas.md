@@ -23,6 +23,18 @@ There are many examples present on the Highcharts -> HighStock site and some adv
 
 * Custom styling CSS in HighCharts. Refer : https://www.highcharts.com/docs/chart-design-and-style/style-by-css  
 
+#### DataTables
+
+`daru-data_tables` is created only to use it in daru-view gem. But `daru-data_tables` gem is not fully completed. Currently it can display table in web applications but not iruby notebook (refer https://github.com/Shekharrajak/daru-data_tables/issues/2).
+
+We want to load large set of data piece by piece as I discussed it here : https://datatables.net/forums/discussion/43379
+But it is still not implemented.
+
+Refer blog post for more info : http://shekharrajak.github.io/blog/GSoC-2017/Coding-Period-Week-7
+
+There are many features we can add in [daru-view/DataTables](https://datatables.net/examples/index).   
+
+
 #### Updating js files 
 
 * Google chart JS and highcharts js must be updated whenever user want. These dependent js files are updated in the official links. Refer : https://github.com/SciRuby/daru-view/issues/47
