@@ -76,3 +76,7 @@ I am not expecting changes in dependent gems, since our requirement is to make i
 * Can we create advance charts [like this](https://www.highcharts.com/blog/snippets/chart-activity-gauges-like-apple-watch/)  by extending the daru-view/highcharts code (i.e. creating methods. How will the data will be send? How those options will be set to modify the charts?)  
 
 * Is it good idea to have some plugin (plugin in the sense, user can add more available adapters for plotting, using some command like `daru-view add_adapter abc_charts`)? Then user will be able to use it. I don't think it is good idea to have many adapters in daru-view itself. It must be easy to extend, when required.
+
+--------------
+
+**Apart from these, if you have any kind of idea or suggestion feel free to add it here.**
