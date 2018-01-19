@@ -79,4 +79,4 @@ I am not expecting changes in dependent gems, since our requirement is to make i
 
 --------------
 
-**Apart from these, if you have any kind of idea or suggestion feel free to add it here.**
+**Apart from these, if you have any kind of idea or suggestion; that can make `daru-view` better, feel free to add it here.**
