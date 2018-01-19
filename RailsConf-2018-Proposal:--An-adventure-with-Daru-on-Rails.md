@@ -14,9 +14,13 @@ Modern Javascript in Rails
 
 ### Outlines 
 
-I will be using GSoC 2017 Blog to show features of [daru-view](https://github.com/SciRuby/daru-view) plugin gem from the the SciRuby blog.
+I will be using GSoC 2017 Blog to show features of [daru-view](https://github.com/SciRuby/daru-view) plugin gem
 
 * [daru-view SciRuby blog](http://sciruby.com/blog/2017/09/01/gsoc-2017-data-visualization-using-daru-view/)
+
+and how we can import and export data in various format using daru-io gem
+
+* [daru-io SciRuby blog](http://sciruby.com/blog/2017/08/29/gsoc-2017-support-to-import-export-of-more-formats/)
 
 Main points will be as follows : 
 
