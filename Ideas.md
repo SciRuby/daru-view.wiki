@@ -11,6 +11,7 @@ is important for us to extend `google_visualr` gems code in `daru-view`, i.e. ad
 
 * [DataView](https://developers.google.com/chart/interactive/docs/reference#DataView), [ChartWrapper class](https://developers.google.com/chart/interactive/docs/reference#chartwrapper-class), [ChartEditor class](https://developers.google.com/chart/interactive/docs/reference#charteditor-class); need to be implemented in daru/view/adapter/googlecharts.
 
+* Export the chart in various format: In google chart we can get the image url using `chart.getImageURI()` , then we can download the chart in different format. refer: https://stackoverflow.com/questions/46417248/how-to-export-google-chart-in-pdf
 
 #### HighCharts 
 
@@ -22,6 +23,8 @@ Highcharts adapter can be used fully offline)
 There are many examples present on the Highcharts -> HighStock site and some advance examples in blog as well ([like this](https://www.highcharts.com/blog/post/5-steps-to-create-an-effective-data-visualization/)).
 
 * Custom styling CSS in HighCharts. Refer : https://www.highcharts.com/docs/chart-design-and-style/style-by-css  
+
+* We can export the chart in various format (like jpg, png, svg, pdf) when we see it in browser (using iruby notebook or web app, we can see the download button at the right corner). So there must be an api(like `chart.export_png`)  using which we can directly download the chart from the code.
 
 #### DataTables
 
