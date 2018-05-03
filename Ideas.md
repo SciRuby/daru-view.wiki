@@ -1,5 +1,22 @@
 **Read about [daru-view here](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view) , before reading this.**
 
+------------------------------
+
+### New Ideas (To be reviewed)
+
+* Currently daru-view depends on gems like google_visualr, lazy_high_charts. Another dependencies were Nyaplot (SciRuby gem), daru-data_tables (created buring GSoC'18 daru-view project). I(Shekhar) personally think that daru-view mustbe independent from google_visualr, lazy_high_charts gems. 
+
+#### Why ?
+
+1. We are extending google_visualr, lazy_high_charts gems in daru-view, so why not to have our own gems, named daru-view-googlecharts, daru-view-highcharts and there we keep updating our code. Also we are not tracking the new commits on google_visualr, lazy_high_charts gems.
+
+2. I personally feel that we need more modular code such that people who understand the googlecharts, highcharts  official tutorials can use the our gem. (i.e. if in future some new features is added then our gem must be able to generate the js code for the same and work smoothly).
+
+
+-------------------------------
+
+### GSoC 2018 accepted Ideas : 
+ 
 One of the good feature `daru-view` provide is, we can use all the function/methods, that plotting tool already have; by accessing 
 chart/table class using `#chart` or `#table`. But we are using `google_visualr`, `lazy_highcharts` gem to actually access the 
 features present in [Google charts JS](https://google-developers.appspot.com/chart/interactive/docs/gallery), [HighCharts](https://www.highcharts.com/demo). 
