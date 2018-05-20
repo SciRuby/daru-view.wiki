@@ -58,6 +58,9 @@ RUN apt-get update && apt-get -y install autoconf
 # we can check them using `libtool -V` and `autoconf -V` ,
 # `automake --version`.
 
+# install curl to use in rake task, like updating js files
+RUN apt-get update && apt-get install curl 
+
 ```
 -------------
 
