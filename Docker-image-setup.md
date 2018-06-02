@@ -59,7 +59,7 @@ RUN apt-get update && apt-get -y install autoconf
 # `automake --version`.
 
 # install curl to use in rake task, like updating js files
-RUN apt-get update && apt-get install curl 
+RUN apt-get update && apt-get install -y curl 
 
 ```
 -------------
