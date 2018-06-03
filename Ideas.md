@@ -6,6 +6,13 @@
 
 * Currently daru-view depends on gems like google_visualr, lazy_high_charts. Another dependencies were Nyaplot (SciRuby gem), daru-data_tables (created buring GSoC'18 daru-view project). I(Shekhar) personally think that daru-view mustbe independent from google_visualr, lazy_high_charts gems. 
 
+* Optimise loading of js files in IRuby notebook and Web application 
+(Using proper design pattern like proxy design pattern). 
+
+* Number of js files are increasing in adpater/js folder. It can make gem bulky. It will be better if user is having net connectiviy and load the js online.
+
+* 
+
 #### Why ?
 
 1. We are extending google_visualr, lazy_high_charts gems in daru-view, so why not to have our own gems, named daru-view-googlecharts, daru-view-highcharts and there we keep updating our code. Also we are not tracking the new commits on google_visualr, lazy_high_charts gems.
