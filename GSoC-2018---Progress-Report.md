@@ -38,16 +38,16 @@ Through this feature, a user can create a GoogleChart by providing the link of t
 Improved the coverage of googlecharts.rb, highcharts.rb, plot.rb, table.rb and some other files.
 
 ### Rails examples of some of the features
-* [Rails app](https://github.com/Shekharrajak/demo_daru-view/pull/2) to import data from google spreadsheet in GoogleCharts.
-* [Rails app](https://github.com/Shekharrajak/demo_daru-view/pull/3) to demonstrate various examples of HighCharts, HighStock and HighMaps.
-* [Rails app](https://github.com/Shekharrajak/demo_daru-view/pull/4) to demonstrate custom CSS in HighCharts.
+* [Rails example](https://github.com/Shekharrajak/demo_daru-view/pull/2) to import data from google spreadsheet in GoogleCharts.
+* [Rails example](https://github.com/Shekharrajak/demo_daru-view/pull/3) to demonstrate various examples of HighCharts, HighStock and HighMaps.
+* [Rails example](https://github.com/Shekharrajak/demo_daru-view/pull/4) to demonstrate custom CSS in HighCharts.
 
 ## Future possibilities in HighCharts (TODOs and challenges faced)
 * Implementing some appropriate design pattern to load the modules and map data in HighCharts.
 * As HighCharts supports multiple series in a single chart, we can add a feature to visualize multiple Daru::DataFrame and Daru::Vector in a single chart (Need to think how user will provide the data - maybe in the series format or some other).
 
 ## Next Plan (Phase 2)
-In the next phase, I will put my effort in the implementation of the following tasks:
+In the next phase (till 10th July), I will put my effort in the implementation of the following tasks:
 ### GoogleCharts related
 * ChartEditor
 * Multiple Charts in a single row
