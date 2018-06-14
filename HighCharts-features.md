@@ -72,6 +72,6 @@ Following are the steps to know how js code has been generated.
   * All of the code to generate js in IRuby notebook is present in [layout_helper_iruby.rb](https://github.com/SciRuby/daru-view/blob/master/lib/daru/view/adapters/highcharts/layout_helper_iruby.rb).
 
 ### TODOs (Challenges faced)
-* If the user provides modules again then it will be loaded again (no matter if it's already been loaded). Similarly, map data is loaded again. So, there is a need to optimize this loading of dependent js files by implementing some appropriate design pattern (like proxy design) to load the modules and map data in HighCharts.
+* If the user provides modules again then it will be loaded again (no matter if it's already been loaded). Similarly, map data is loaded again. So, there is a need to optimize this loading of dependent js files by implementing some appropriate design pattern (like proxy design) to load the modules and map data in HighCharts. Refer this [comment](https://github.com/SciRuby/daru-view/pull/92#discussion_r192598853).
 * As HighCharts supports multiple series in a single chart, we can add a feature to visualize multiple Daru::DataFrame and Daru::Vector in a single chart (Need to think how user will provide the data - maybe in the series format or some other).
 * Due the large number of map data, js files have been increased tremendously which makes the gem bulky. Other way round is to completely switch too online mode to load the js files.
