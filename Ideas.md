@@ -11,7 +11,7 @@
 
 * Number of js files are increasing in adpater/js folder. It can make gem bulky. It will be better if user is having net connectiviy and load the js online.
 
-* 
+* Strategy design pattern , to change the behaviour of plot and table object runtime.
 
 #### Why ?
 
