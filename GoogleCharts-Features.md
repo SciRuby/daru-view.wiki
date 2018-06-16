@@ -10,3 +10,4 @@ For example:
 ### Examples
 
 ### TODOs
+* Right now, `plot.table` contains an empty table as DataTable is extracted through javascript when the URL is provided. To extract the table content, we can use the URL of the google spreadsheet (which provides the JSON content) provided by the user and store this content in the DataFrame. (Refer this [comment](https://github.com/SciRuby/daru-view/pull/88#discussion_r195051464))
