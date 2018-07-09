@@ -75,3 +75,17 @@ Following are the steps to know how js code has been generated.
 * If the user provides modules again then it will be loaded again (no matter if it's already been loaded). Similarly, map data is loaded again. So, there is a need to optimize this loading of dependent js files by implementing some appropriate design pattern (like proxy design) to load the modules and map data in HighCharts. Refer this [comment](https://github.com/SciRuby/daru-view/pull/92#discussion_r192598853).
 * As HighCharts supports multiple series in a single chart, we can add a feature to visualize multiple Daru::DataFrame and Daru::Vector in a single chart (Need to think how user will provide the data - maybe in the series format or some other).
 * Due to a large number of map data, js files have been increased tremendously which makes the gem bulky. Another way round is to completely switch to the online mode to load the js files.
+
+
+--------
+
+# Custom Styling CSS in HighCharts
+
+### API
+To use [custom styling CSS](https://www.highcharts.com/docs/chart-design-and-style/style-by-css) in HighCharts, a daru-view user needs to pass an additional option `css` in which he can specify the CSS to apply on that Chart.
+
+For example:
+![css](https://32teethglitter.files.wordpress.com/2018/05/css0.png)
+
+### Examples
+To understand the usage of this feature, check out some more examples [here](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/4dd8a7569ba6f9a03f5c381bf0ff9a59a0b84c19/spec/dummy_iruby/HighCharts%20-%20Custom%20styling%20in%20CSS.ipynb).
