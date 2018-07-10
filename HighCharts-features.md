@@ -82,7 +82,7 @@ Following are the steps to know how js code has been generated.
 # Custom Styling CSS in HighCharts
 
 ### API
-To use [custom styling CSS](https://www.highcharts.com/docs/chart-design-and-style/style-by-css) in HighCharts, a daru-view user needs to pass an additional option `css` in which he can specify the CSS to apply on that Chart.
+To use [custom styling CSS](https://www.highcharts.com/docs/chart-design-and-style/style-by-css) in HighCharts, a daru-view user needs to pass an additional option `css` in which he/she can specify the CSS to apply on that Chart as a String Array.
 
 For example:
 ![css](https://32teethglitter.files.wordpress.com/2018/05/css0.png)
