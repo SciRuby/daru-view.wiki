@@ -7,15 +7,15 @@
 
 ### Features related to HighCharts:
 #### HighStock ([PR](https://github.com/SciRuby/daru-view/pull/89) #89)
-Implemented the HighStock feature in daru-view. HighStock along with all the core functionalities of HighCharts possess some [additional features](https://www.highcharts.com/docs/chart-concepts/understanding-highstock) like range slider, scrollbar, navigator and scrollbar.
+Implemented the HighStock feature in daru-view. HighStock along with all the core functionalities of HighCharts possess some [additional features](https://www.highcharts.com/docs/chart-concepts/understanding-highstock) like range slider, scrollbar, navigator and scrollbar. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/HighCharts-features#highstock).
 ![HighStock](https://32teethglitter.files.wordpress.com/2018/05/highstock.png)
 
 #### HighMap ([PR](https://github.com/SciRuby/daru-view/pull/92) #92)
-Implemented the HighMap feature in daru-view. HighMaps are the Highcharts for geo maps. In daru-view, HighMaps have been implemented as a plugin for Highcharts.
+Implemented the HighMap feature in daru-view. HighMaps are the Highcharts for geo maps. In daru-view, HighMaps have been implemented as a plugin for Highcharts. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/HighCharts-features#highmap).
 ![HighMap](https://32teethglitter.files.wordpress.com/2018/05/highmap_india.png)
 
 #### Custom Styling CSS in HighCharts ([PR](https://github.com/SciRuby/daru-view/pull/93) #93)
-In custom styling CSS, I have implemented the Styled mode for web frameworks but as there is no method to load CSS files in IRuby notebook, I have kept classic mode for IRuby notebook where some styling can be provided.
+In custom styling CSS, I have implemented the Styled mode for web frameworks but as there is no method to load CSS files in IRuby notebook, I have kept classic mode for IRuby notebook where some styling can be provided. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/HighCharts-features#custom-styling-css-in-highcharts).
 ![CSS styling](https://32teethglitter.files.wordpress.com/2018/05/css0.png)
 
 #### Exporting HighCharts to different formats ([PR](https://github.com/SciRuby/daru-view/pull/94))
@@ -31,7 +31,7 @@ With ChartWrapper feature, we can now use another option `view` which provides t
 ![ChartWrapper](https://32teethglitter.files.wordpress.com/2018/06/chartwrapper2.png)
 
 #### Import data from google spreadsheet ([PR](https://github.com/SciRuby/daru-view/pull/88) #88)
-Through this feature, a user can create a GoogleChart by providing the link of the spreadsheet and can perform various queries on it.
+Through this feature, a user can create a GoogleChart by providing the link of the spreadsheet and can perform various queries on it. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/GoogleCharts-Features#importing-data-from-google-spreadsheet).
 ![spreadsheet](https://32teethglitter.files.wordpress.com/2018/06/import_spreadsheet.png)
 
 ### Improving the coverage of daru-view ([PR](https://github.com/SciRuby/daru-view/pull/90) #90, [PR](https://github.com/SciRuby/daru-view/pull/84) #84, [PR](https://github.com/SciRuby/daru-view/pull/82) #82, [PR](https://github.com/SciRuby/daru-view/pull/81) #81, [PR](https://github.com/SciRuby/daru-view/pull/80) #80)
@@ -58,4 +58,31 @@ In the next phase (till 10th July), I will put my effort in the implementation o
 * Introducing the third parameter (for user options).
 * Transfering js files to assets folder (Refactoring of rake tasks).
 
+## Phase 2
 
+## Work completed/ In Progress:
+
+#### ChartEditor ([PR](https://github.com/SciRuby/daru-view/pull/96) #96):
+The [ChartEditor](https://developers.google.com/chart/interactive/docs/reference#charteditor-class) class enables the user to customize the chart through the in-page dialog box. This dialog box provides numerous features to edit the chart at runtime.
+![charteditor](https://32teethglitter.files.wordpress.com/2018/06/ce.png)
+
+##### Difficulties:
+In IRuby notebook, the dialog box appears behind the elements of the notebook. I have tried some ways to figure this out ([refer](https://discourse.ruby-data.org/t/gsoc-2108-project-advance-features-in-daru-view-discussion/43/42?u=prakriti)) but the problem still persists.
+
+#### Multiple Charts in a single row ([PR](https://github.com/SciRuby/daru-view/pull/97) #97):
+With this feature, a user gets to simultaneously compare its visualization with different chart types and adapters (GoogleCharts, HighCharts and NyaPlot).
+![Multiple Charts](https://32teethglitter.files.wordpress.com/2018/07/multiple_gc_hc.png)
+
+#### Exporting of GoogleCharts ([PR](https://github.com/SciRuby/daru-view/pull/98) #98):
+GoogleCharts official JS does not provide any way to export the chart. However, we can have access to a PNG image of a chart (only corecharts and geocharts) using the getImageURI() method. By creating a dummy element, I have managed to export the chart in PNG format, however, it is difficult for other formats. I tried other formats (jpg and pdf) in this [PR](https://github.com/SciRuby/daru-view/pull/101) but they do not work in IRuby notebook (see this [blog](https://32teethglitter.wordpress.com/2018/06/24/gsoc-2018-coding-week-5-6/)).
+![export](https://32teethglitter.files.wordpress.com/2018/06/download.png)
+
+#### Handling Events in Google Charts ([PR](https://github.com/SciRuby/daru-view/pull/100) #100):
+This feature provides a user with the facility to write their own javascript code in Google Charts in the form of events and listeners. This improves the interaction of the user with the visualization.
+![Handling Events](https://32teethglitter.files.wordpress.com/2018/07/handling_events.png)
+
+#### Move JS files to assets folder ([PR](https://github.com/SciRuby/daru-view/pull/102) #102, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/18) #18 in daru-data_tables):
+Refactored rake tasks to move dependent js and CSS files to the assets folder.
+
+#### Add `access_row_tuples_by_indexs` in daru ([PR](https://github.com/SciRuby/daru/pull/463) #463 in daru):
+Faced with a critical issue in daru-view unexpectedly as Travis was failing. This happened because a public method `access_row_tuples_by_indexs` was removed from the daru repository. This method was used in daru-view, so it needs to be reverted.
