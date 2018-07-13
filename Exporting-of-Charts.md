@@ -1,7 +1,8 @@
 ## Exporting of HighCharts:
+Through this feature, a user can export the HighChart in various formats (PDF, PNG, JPEG, and SVG) using the code. Default value is PNG.
 
 ### API
-Through this feature, user can export the HighChart in various formats (PDF, PNG, JPEG, and SVG) using the code. To export a HighChart follow these steps:
+To export a HighChart follow these steps:
 * Add the line `plot.export(export_type, file_name)` after generating the Daru::View::Plot object.
 * That's it. Sit back and enjoy. :)
 
