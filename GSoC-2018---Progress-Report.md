@@ -20,6 +20,7 @@ In custom styling CSS, I have implemented the Styled mode for web frameworks but
 
 #### Exporting HighCharts to different formats ([PR](https://github.com/SciRuby/daru-view/pull/94))
 Offline exporting is provided in web frameworks while right now online exporting is being provided in IRuby notebook. Four formats are supported (PDF, PNG, JPEG, SVG) to export the HighChart using the code. Need to have some discussion over whether to keep online or offline exporting in IRuby notebook.
+For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/Exporting-of-Charts#exporting-of-highcharts).
 ![Export highchart](https://32teethglitter.files.wordpress.com/2018/06/export_highchart.png)
 
 #### Loading of different HighCharts modules and HighMap data ([commit1](https://github.com/SciRuby/daru-view/pull/92/commits/dc876d00b038d8f9eac4f65c1e7e70cfb43d9ebd), [commit2](https://github.com/SciRuby/daru-view/pull/92/commits/c242a7cb856802a18b7639f486abe5d04674a392)).
@@ -27,7 +28,7 @@ Now, if some particular module is needed to draw a HighChart, it can be provided
 
 ### Features related to GoogleCharts
 #### ChartWrapper ([PR](https://github.com/SciRuby/daru-view/pull/95) #95)
-With ChartWrapper feature, we can now use another option `view` which provides the facility to visualize only some of the columns. Also, it paves the way for ChartEditor to get implemented as ChartEditor only works on ChartWrapper.
+With ChartWrapper feature, we can now use another option `view` which provides the facility to visualize only some of the columns. Also, it paves the way for ChartEditor to get implemented as ChartEditor only works on ChartWrapper. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/GoogleCharts-Features#chartwrapper).
 ![ChartWrapper](https://32teethglitter.files.wordpress.com/2018/06/chartwrapper2.png)
 
 #### Import data from google spreadsheet ([PR](https://github.com/SciRuby/daru-view/pull/88) #88)
@@ -63,7 +64,7 @@ In the next phase (till 10th July), I will put my effort in the implementation o
 ## Work completed/ In Progress:
 
 #### ChartEditor ([PR](https://github.com/SciRuby/daru-view/pull/96) #96):
-The [ChartEditor](https://developers.google.com/chart/interactive/docs/reference#charteditor-class) class enables the user to customize the chart through the in-page dialog box. This dialog box provides numerous features to edit the chart at runtime.
+The [ChartEditor](https://developers.google.com/chart/interactive/docs/reference#charteditor-class) class enables the user to customize the chart through the in-page dialog box. This dialog box provides numerous features to edit the chart at runtime. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/GoogleCharts-Features#charteditor).
 ![charteditor](https://32teethglitter.files.wordpress.com/2018/06/ce.png)
 
 ##### Difficulties:
@@ -71,6 +72,7 @@ In IRuby notebook, the dialog box appears behind the elements of the notebook. I
 
 #### Multiple Charts in a single row ([PR](https://github.com/SciRuby/daru-view/pull/97) #97):
 With this feature, a user gets to simultaneously compare its visualization with different chart types and adapters (GoogleCharts, HighCharts and NyaPlot).
+For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/Multiple-Charts-using-PlotList).
 ![Multiple Charts](https://32teethglitter.files.wordpress.com/2018/07/multiple_gc_hc.png)
 
 #### Exporting of GoogleCharts ([PR](https://github.com/SciRuby/daru-view/pull/98) #98):
@@ -79,6 +81,7 @@ GoogleCharts official JS does not provide any way to export the chart. However, 
 
 #### Handling Events in Google Charts ([PR](https://github.com/SciRuby/daru-view/pull/100) #100):
 This feature provides a user with the facility to write their own javascript code in Google Charts in the form of events and listeners. This improves the interaction of the user with the visualization.
+For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/GoogleCharts-Features#handling-events).
 ![Handling Events](https://32teethglitter.files.wordpress.com/2018/07/handling_events.png)
 
 #### Move JS files to assets folder ([PR](https://github.com/SciRuby/daru-view/pull/102) #102, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/18) #18 in daru-data_tables):
@@ -86,3 +89,108 @@ Refactored rake tasks to move dependent js and CSS files to the assets folder.
 
 #### Add `access_row_tuples_by_indexs` in daru ([PR](https://github.com/SciRuby/daru/pull/463) #463 in daru):
 Faced with a critical issue in daru-view unexpectedly as Travis was failing. This happened because a public method `access_row_tuples_by_indexs` was removed from the daru repository. This method was used in daru-view, so it needs to be reverted.
+
+## Phase 3
+
+## Work completed/ In Progress:
+
+#### DataTables related ([PR](https://github.com/SciRuby/daru-view/pull/104) #104 in daru-view, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/20) #20 in daru-data_tables):
+Visit this [page](https://github.com/SciRuby/daru-view/wiki/DataTables-to-load-large-set-data-in-daru-view-table#api) for the detailed explanation.
+Numerous updations have been done in DataTables to carry out the following tasks:
+
+##### Use javascript Array rather than HTML table in DataTables:
+Earlier, data was converted in the form of HTML table. This had the limitaion that only ~5000 rows can be added in the DataTable at a time ([refer](https://datatables.net/faqs/#General-initialisation)). Things got better when I shifted to javascript array for the further server-side implementation (as datatable can take Array of Array).
+
+##### Resolved this [issue](https://github.com/Shekharrajak/daru-data_tables/issues/19) in DataTables:
+There was an issue the datatables that all the tables were overwritten by the last drawn table. This has been resolved now.
+
+##### Loading a large set of data piece by piece:
+I have implemented server-side processing (using ajax option in DataTables) in DataTables for more than 50000 data rows and client-side processing below that. This is done because server-side processing searching is not done properly.
+
+This feature enables the user to load millions of rows in the table.
+![dt1](https://user-images.githubusercontent.com/19255749/43045196-9620cb84-8dd1-11e8-8455-0eee1104f232.png)
+![dt2](https://user-images.githubusercontent.com/19255749/43045197-9aff7cc2-8dd1-11e8-9536-c1cf2514ea44.png)
+
+##### Updated the API of daru-data_tables:
+Lots of updating and refactoring was done to improve the API of daru-data_tables.
+
+##### Added `export_html_file` and `generate_html` methods for datatables:
+These methods allow the exporting of HTML code of the DataTable in a file.
+
+##### Added tests and documentation:
+Testing and documentation were the need of the hour in daru-data_tables. Along with tests in daru-data_tables, I added specs and documentation for the datatables adapter in daru-view.
+
+##### Added rails examples in daru-data_tables:
+To demonstrate the features of this gem, I added some rails examples in the same.
+
+#### Formatters in GoogleCharts ([PR](https://github.com/SciRuby/daru-view/pull/110) #110):
+The Google Visualization API provides formatters that can be used to reformat data in a visualization. These formatters change the formatted value of the specified column in all rows. There are six kinds of formatters available right now: Arrow, Bar, Number, Date, Color, and Pattern.
+For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/GoogleCharts-Features#formatters-for-google-datatables).
+
+![formatters](https://32teethglitter.files.wordpress.com/2018/07/for1.png)
+
+#### Added a method to load dependent scripts for multiple adapters ([PR](https://github.com/SciRuby/daru-view/pull/107) #107):
+I have added the method `dependent_scripts` to load the dependent script for multiple adapters at once in both IRuby notebook and web frameworks. Have a look at these [examples](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/3fe934451550bfbb4a7fa6accd39f69dc0b11a89/spec/dummy_iruby/Load%20Multiple%20Adapters.ipynb).
+
+#### Rake Task to add new adapter templates ([PR](https://github.com/SciRuby/daru-view/pull/112) #112):
+Added a rake task to generate the sample template for the adapter. The template contains all the necessary methods to add an adapter like `init`, `div`, `init_script`, `init_ruby` and `export_html_file` as TODO.
+Running this command:
+![rake1](https://user-images.githubusercontent.com/19255749/43291126-0292d74c-914e-11e8-8407-ab4b028e3ea1.png)
+
+generates the following file in daru/view/adapters
+![rake2](https://user-images.githubusercontent.com/19255749/43291216-492415fe-914e-11e8-96d9-15e4a99e9447.png)
+
+#### Rename Daru::DataTables::DataTable to Daru::View::DataTable ([PR](https://github.com/SciRuby/daru-view/pull/114) #114 in daru-view, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/22) in daru-data_tables):
+As daru-data_tables is a plugin gem for daru-view, it needs to be initialized in a different way. Now, it can be instantiated as `Daru::View::DataTable.new(data, options)`.
+
+#### Reduce a bunch of lines due to JS files in source HTML in rails ([PR](https://github.com/SciRuby/daru-view/pull/115) #115 in daru-view, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/23) #23 in daru-data_tables):
+This aims to remove a bunch of lines that occur in the head tag in rails. In rails, the one line of code we actually need to write in `daru-view` is for a class called `Engine`, this is going to inherit from `Rails::Engine`, and this is more or less saying that when rails loads this gem, it's going to look for this Engine class, and if it's defined, it's going to treat this gem's directory structure a little bit differently. It's going to work sort of like your rails application, almost as if you had a rails app inside of a rails app. 
+To carry this out, dependent JS and CSS files are shifted to vendor/assets/javascripts and vendor/assets/stylesheets respectively, so that, JS can be included in the app/assets/javascripts/application.js file as:
+
+```
+//= require highcharts/highcharts                                                           
+//= require highcharts/highcharts-more
+//= require highcharts/map
+//= require jquery-latest.min
+//= require jquery.dataTables
+```
+and CSS files can be included as:
+```
+ *= require jquery.dataTables
+```
+
+Include the below line in the head of the layout file:
+```
+<%= javascript_include_tag "application" %>
+<%= stylesheet_link_tag "application" %>
+```
+
+Note: The previous method to use `<%=raw Daru::View.dependent_script(:highcharts) %>` will also work.
+
+##### Difficulties:
+Right now this has only been done for rails. Other web frameworks do not provide much flexibility and there are fewer resources available to search. I am trying to reduce lines in Sinatra and nanoc too but still facing many difficulties. Loading JS and CSS files in the app (by keeping these files in the app) can be done, but loading these files from daru-view in the sinatra/nanoc/other frameworks is not an easy task. I have also opened this [issue](https://github.com/sinatra/sinatra/issues/1465) in the sinatra repo.
+
+#### Improved Code Quality ([PR](https://github.com/SciRuby/daru-view/pull/116) #116, [PR](https://github.com/SciRuby/daru-view/pull/76) #76, [PR](https://github.com/SciRuby/daru-view/pull/73) #73, [PR](https://github.com/SciRuby/daru-view/pull/74) #74):
+Improved code quality of the project by fixing various rubocop comments in these PRs and also during working in other PRs.
+
+#### Added examples in web frameworks:
+Rails examples:
+* Importing data from google spreadsheet in google charts - [#2](https://github.com/Shekharrajak/demo_daru-view/pull/2)
+* HighCharts, HighStock, HighMaps examples - [#3](https://github.com/Shekharrajak/demo_daru-view/pull/3)
+* Custom CSS in highcharts example - [#4](https://github.com/Shekharrajak/demo_daru-view/pull/4)
+* ChartWrapper examples - [#6](https://github.com/Shekharrajak/demo_daru-view/pull/6)
+* Multiple Charts using PlotList examples - [#8](https://github.com/Shekharrajak/demo_daru-view/pull/8)
+* DataTables examples - [#10](https://github.com/Shekharrajak/demo_daru-view/pull/10)
+* ChartEditor examples - [#9](https://github.com/Shekharrajak/demo_daru-view/pull/9)
+* Formatters examples - [#11](https://github.com/Shekharrajak/demo_daru-view/pull/11)
+* Handling events examples - [#12](https://github.com/Shekharrajak/demo_daru-view/pull/12)
+
+Sinatra Examples:
+* Importing data from google spreadsheet in google charts - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/dfddd1479a0fdc558b7383826fe3be85005a1c8a)
+* HighCharts, HighStock, HighMaps examples - [#14](https://github.com/Shekharrajak/demo_daru-view/pull/14)
+* Custom CSS in highcharts examples - [#13](https://github.com/Shekharrajak/demo_daru-view/pull/13)
+* ChartWrapper examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/000d5628d9b5a1b2cca5577e40b457390f730fb5)
+* Multiple Charts using PlotList examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/ea1e25ffcfe146806e5acaa6514071bba49bb007)
+* DataTables examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/cfb50da810294e29cf66c8e3a7b4c0e40493d9ec)
+* Handling events examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/687404cdc90cbf1091514e65512c87cdde976cbf)
+* Formatters examples - [#16](https://github.com/Shekharrajak/demo_daru-view/pull/16)
