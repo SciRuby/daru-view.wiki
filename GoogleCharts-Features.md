@@ -94,3 +94,20 @@ To understand the API and its usage, do visit these [examples](http://nbviewer.j
 ### Difficulties:
 Out of these six formatters, Arrow and Bar are causing some issues and rest are working fine.
 Bar formatter is working correctly in rails but in IRuby notebook it generates weird bars. Arrow formatter is neither generating arrows in nbviewer (working fine in localhost) nor in rails.
+
+## ChartEditor
+
+### API
+The [ChartEditor](https://developers.google.com/chart/interactive/docs/reference#charteditor-class) class is used to open an in-page dialog box that enables a user to customize a visualization on the fly.
+
+For example, you have drawn a bar chart and you want to try out some modifications on it. Say, its title is pretty small and you want to see it bigger or you want to try out some new Chart type. Poof!! you can do it all on the same chart. :)
+![ce1](https://32teethglitter.files.wordpress.com/2018/06/ce_code.png)
+![ce2](https://32teethglitter.files.wordpress.com/2018/06/ce.png)
+
+##### How would I use it in daru-view?
+
+Just need to add `chart_class` as Charteditor and done. You can see the edit button to customize the chart.
+
+##### Difficulties
+
+In IRuby notebook, the dialog box appears behind the elements of the notebook. I have tried some ways to figure this out ([refer](https://discourse.ruby-data.org/t/gsoc-2108-project-advance-features-in-daru-view-discussion/43/42?u=prakriti)) but the problem still persists.
