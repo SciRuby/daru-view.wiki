@@ -194,3 +194,4 @@ Sinatra Examples:
 * DataTables examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/cfb50da810294e29cf66c8e3a7b4c0e40493d9ec)
 * Handling events examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/687404cdc90cbf1091514e65512c87cdde976cbf)
 * Formatters examples - [#16](https://github.com/Shekharrajak/demo_daru-view/pull/16)
+* ChartEditor examples - [#17](https://github.com/Shekharrajak/demo_daru-view/pull/17)
