@@ -142,6 +142,11 @@ generates the following file in daru/view/adapters
 
 #### Rename Daru::DataTables::DataTable to Daru::View::DataTable ([PR](https://github.com/SciRuby/daru-view/pull/114) #114 in daru-view, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/22) in daru-data_tables):
 As daru-data_tables is a plugin gem for daru-view, it needs to be initialized in a different way. Now, it can be instantiated as `Daru::View::DataTable.new(data, options)`.
+Add this code in controller:
+![dvt1](https://32teethglitter.files.wordpress.com/2018/08/dvt1.png)
+
+to generate this DataTable:
+![dvt2](https://32teethglitter.files.wordpress.com/2018/08/dvt2.png)
 
 #### Reduce a bunch of lines due to JS files in source HTML in rails ([PR](https://github.com/SciRuby/daru-view/pull/115) #115 in daru-view, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/23) #23 in daru-data_tables):
 This aims to remove a bunch of lines that occur in the head tag in rails. In rails, the one line of code we actually need to write in `daru-view` is for a class called `Engine`, this is going to inherit from `Rails::Engine`, and this is more or less saying that when rails loads this gem, it's going to look for this Engine class, and if it's defined, it's going to treat this gem's directory structure a little bit differently. It's going to work sort of like your rails application, almost as if you had a rails app inside of a rails app. 
