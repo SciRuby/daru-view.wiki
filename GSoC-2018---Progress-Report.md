@@ -134,11 +134,6 @@ I have added the method `dependent_scripts` to load the dependent script for mul
 
 #### Rake Task to add new adapter templates ([PR](https://github.com/SciRuby/daru-view/pull/112) #112):
 Added a rake task to generate the sample template for the adapter. The template contains all the necessary methods to add an adapter like `init`, `div`, `init_script`, `init_ruby` and `export_html_file` as TODO.
-Running this command:
-![rake1](https://user-images.githubusercontent.com/19255749/43291126-0292d74c-914e-11e8-8407-ab4b028e3ea1.png)
-
-generates the following file in daru/view/adapters
-![rake2](https://user-images.githubusercontent.com/19255749/43291216-492415fe-914e-11e8-96d9-15e4a99e9447.png)
 
 #### Rename Daru::DataTables::DataTable to Daru::View::DataTable ([PR](https://github.com/SciRuby/daru-view/pull/114) #114 in daru-view, [PR](https://github.com/Shekharrajak/daru-data_tables/pull/22) in daru-data_tables):
 As daru-data_tables is a plugin gem for daru-view, it needs to be initialized in a different way. Now, it can be instantiated as `Daru::View::DataTable.new(data, options)`.
