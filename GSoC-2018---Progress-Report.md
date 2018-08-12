@@ -174,6 +174,7 @@ Right now this has only been done for rails. Other web frameworks do not provide
 Improved code quality of the project by fixing various rubocop comments in these PRs and also during working in other PRs.
 
 #### Added examples in web frameworks:
+##### In [demo_daru-view](https://github.com/Shekharrajak/demo_daru-view/tree/master/demo_rails):
 Rails examples:
 * Importing data from google spreadsheet in google charts - [#2](https://github.com/Shekharrajak/demo_daru-view/pull/2)
 * HighCharts, HighStock, HighMaps examples - [#3](https://github.com/Shekharrajak/demo_daru-view/pull/3)
@@ -195,3 +196,6 @@ Sinatra Examples:
 * Handling events examples - [#5 commit](https://github.com/Shekharrajak/demo_daru-view/pull/15/commits/687404cdc90cbf1091514e65512c87cdde976cbf)
 * Formatters examples - [#16](https://github.com/Shekharrajak/demo_daru-view/pull/16)
 * ChartEditor examples - [#17](https://github.com/Shekharrajak/demo_daru-view/pull/17)
+
+##### In [daru_examples_io_view_rails](https://github.com/Shekharrajak/daru_examples_io_view_rails):
+* Added examples for various countries data - [#18](https://github.com/Shekharrajak/daru_examples_io_view_rails/pull/18)
