@@ -8,15 +8,15 @@
 ### Features related to HighCharts:
 #### HighStock ([PR](https://github.com/SciRuby/daru-view/pull/89) #89)
 Implemented the HighStock feature in daru-view. HighStock along with all the core functionalities of HighCharts possess some [additional features](https://www.highcharts.com/docs/chart-concepts/understanding-highstock) like range slider, scrollbar, navigator and scrollbar. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/HighCharts-features#highstock).
-![HighStock](https://32teethglitter.files.wordpress.com/2018/05/highstock.png)
+![hs](https://32teethglitter.files.wordpress.com/2018/05/hs.png)
 
 #### HighMap ([PR](https://github.com/SciRuby/daru-view/pull/92) #92)
 Implemented the HighMap feature in daru-view. HighMaps are the Highcharts for geo maps. In daru-view, HighMaps have been implemented as a plugin for Highcharts. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/HighCharts-features#highmap).
-![HighMap](https://32teethglitter.files.wordpress.com/2018/05/highmap_india.png)
+![HighMap](https://32teethglitter.files.wordpress.com/2018/05/hm_india.png)
 
 #### Custom Styling CSS in HighCharts ([PR](https://github.com/SciRuby/daru-view/pull/93) #93)
 In custom styling CSS, I have implemented the Styled mode for web frameworks but as there is no method to load CSS files in IRuby notebook, I have kept classic mode for IRuby notebook where some styling can be provided. For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/HighCharts-features#custom-styling-css-in-highcharts).
-![CSS styling](https://32teethglitter.files.wordpress.com/2018/05/css0.png)
+![CSS styling](https://32teethglitter.files.wordpress.com/2018/05/css.png)
 
 #### Exporting HighCharts to different formats ([PR](https://github.com/SciRuby/daru-view/pull/94))
 Offline exporting is provided in web frameworks while right now online exporting is being provided in IRuby notebook. Four formats are supported (PDF, PNG, JPEG, SVG) to export the HighChart using the code. Need to have some discussion over whether to keep online or offline exporting in IRuby notebook.
