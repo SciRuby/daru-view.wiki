@@ -24,7 +24,7 @@ For more details, visit this [page](https://github.com/SciRuby/daru-view/wiki/Ex
 ![Export highchart](https://32teethglitter.files.wordpress.com/2018/06/export_highchart.png)
 
 #### Loading of different HighCharts modules and HighMap data ([commit1](https://github.com/SciRuby/daru-view/pull/92/commits/dc876d00b038d8f9eac4f65c1e7e70cfb43d9ebd), [commit2](https://github.com/SciRuby/daru-view/pull/92/commits/c242a7cb856802a18b7639f486abe5d04674a392)).
-Now, if some particular module is needed to draw a HighChart, it can be provided in the `modules` option. [Examples](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/c242a7cb856802a18b7639f486abe5d04674a392/spec/dummy_iruby/Highcharts%20-%20More%20Chart%20Types%20(Using%20modules).ipynb).
+Now, if some particular module is needed to draw a HighChart, it can be provided in the `modules` option. [Examples](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/Highcharts%20-%20More%20Chart%20Types%20%28Using%20modules%29.ipynb).
 
 ### Features related to GoogleCharts
 #### ChartWrapper ([PR](https://github.com/SciRuby/daru-view/pull/95) #95)
