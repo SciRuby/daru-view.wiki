@@ -3,16 +3,16 @@
 
 ### API
 
-To use [HighStock](https://www.highcharts.com/stock/demo), daru-view user just need to pass an additional option `chart_class` with its value as 'stock'.
+To use [HighStock](https://www.highcharts.com/stock/demo), daru-view user just need to pass an additional option `chart_class` with its value as 'stock' in the third parameter of the Plot object.
 
 For example:
-![HighStock](https://32teethglitter.files.wordpress.com/2018/05/highstock.png)
+![hs](https://32teethglitter.files.wordpress.com/2018/05/hs.png)
 
 ### Examples
 For more examples do visit the following links.
-* HighStock - [Chart types](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/Highstock%20-%20Chart%20types.ipynb)
-* HighStock - [General](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/Highstock%20-%20General.ipynb)
-* HighStock - [Various Features](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/Highstock%20-%20Various%20features.ipynb)
+* HighStock - [Chart types](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/Highstock%20-%20Chart%20types.ipynb)
+* HighStock - [General](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/Highstock%20-%20General.ipynb)
+* HighStock - [Various Features](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/Highstock%20-%20Various%20features.ipynb)
 ### How daru-view generates the JS code
 Following are the steps to know how js code has been generated.
 * Firstly, daru-view user will generate the Daru::View::Plot(data, options) object and will call `div`(for web frameworks and `show_in_iruby` for IRuby notebook).
@@ -42,15 +42,15 @@ Following are the steps to know how js code has been generated.
 To use [HighMap](https://www.highcharts.com/stock/demo), a daru-view user just need to pass an additional option `chart_class` with its value as 'map'.
 
 For example:
-![HighMap](https://32teethglitter.files.wordpress.com/2018/05/highmap_india.png)
+![HighMap](https://32teethglitter.files.wordpress.com/2018/05/hm_india.png)
 
 ### Examples
 HighMaps additional official examples for each country can be found [here](https://code.highcharts.com/mapdata/).
 For more examples do visit the following links.
-* HighMaps - [Countries](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/HighMaps%20-%20Countries%20with%20data%20as%20DataFrame.ipynb)
-* HighMaps - [General](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/HighMaps%20|%20General.ipynb)
-* HighMaps - [Series type](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/HighMaps%20|%20Series%20Types.ipynb)
-* HighMaps - [Dynamic](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/5db05fa4d46edb5861124dc5889892f5ebca841c/spec/dummy_iruby/HighMaps%20-%20Dynamic.ipynb)
+* HighMaps - [Countries](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/HighMaps%20-%20Countries%20with%20data%20as%20DataFrame.ipynb)
+* HighMaps - [General](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/HighMaps%20%7C%20General.ipynb)
+* HighMaps - [Series type](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/HighMaps%20%7C%20Series%20Types.ipynb)
+* HighMaps - [Dynamic](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/master/spec/dummy_iruby/HighMaps%20-%20Dynamic.ipynb)
 
 ### How daru-view generates the JS code
 Following are the steps to know how js code has been generated.
@@ -85,7 +85,7 @@ Following are the steps to know how js code has been generated.
 To use [custom styling CSS](https://www.highcharts.com/docs/chart-design-and-style/style-by-css) in HighCharts, a daru-view user needs to pass an additional option `css` in which he/she can specify the CSS to apply on that Chart as a String Array.
 
 For example:
-![css](https://32teethglitter.files.wordpress.com/2018/05/css0.png)
+![css](https://32teethglitter.files.wordpress.com/2018/05/css.png)
 
 ### Examples
 To understand the usage of this feature, check out some more examples [here](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/4dd8a7569ba6f9a03f5c381bf0ff9a59a0b84c19/spec/dummy_iruby/HighCharts%20-%20Custom%20styling%20in%20CSS.ipynb).
