@@ -3,7 +3,7 @@
 
 ### API
 
-To use [HighStock](https://www.highcharts.com/stock/demo), daru-view user just need to pass an additional option `chart_class` with its value as 'stock' in the third parameter of the Plot object.
+To use [HighStock](https://www.highcharts.com/stock/demo), daru-view user just need to pass an additional option `chart_class` with its value as 'stock' in the third parameter of the Plot object (refer this [PR]()).
 
 For example:
 ![hs](https://32teethglitter.files.wordpress.com/2018/05/hs.png)
@@ -39,7 +39,7 @@ Following are the steps to know how js code has been generated.
 
 ### API
 
-To use [HighMap](https://www.highcharts.com/stock/demo), a daru-view user just need to pass an additional option `chart_class` with its value as 'map'.
+To use [HighMap](https://www.highcharts.com/stock/demo), a daru-view user just need to pass an additional option `chart_class` with its value as 'map' in the third parameter of the Plot object.
 
 For example:
 ![HighMap](https://32teethglitter.files.wordpress.com/2018/05/hm_india.png)
@@ -88,4 +88,4 @@ For example:
 ![css](https://32teethglitter.files.wordpress.com/2018/05/css.png)
 
 ### Examples
-To understand the usage of this feature, check out some more examples [here](http://nbviewer.jupyter.org/github/Prakriti-nith/daru-view/blob/4dd8a7569ba6f9a03f5c381bf0ff9a59a0b84c19/spec/dummy_iruby/HighCharts%20-%20Custom%20styling%20in%20CSS.ipynb).
+To understand the usage of this feature, check out some more examples [here](http://nbviewer.jupyter.org/github/SciRuby/daru-view/blob/02f21a7c61baab276c0c5f0acdd94b2e6d478c8a/spec/dummy_iruby/HighCharts%20-%20Custom%20styling%20in%20CSS.ipynb).
