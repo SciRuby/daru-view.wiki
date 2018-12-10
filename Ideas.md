@@ -9,7 +9,7 @@
 * Optimise loading of js files in IRuby notebook and Web application 
 (Using proper design pattern like proxy design pattern). 
 
-* Number of js files are increasing in adpater/js folder. It can make gem bulky. It will be better if user is having net connectiviy and load the js online.
+* Number of js files are increasing in adpater/js folder. It can make gem bulky. It will be better if user is having net connectiviy then load the js online (or during the installation of the gem download the js, css files in vendor/assets folder).
 
 * Strategy design pattern , to change the behaviour of plot and table object runtime.
 
