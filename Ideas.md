@@ -11,7 +11,9 @@
 
 * Number of js files are increasing in adpater/js folder. It can make gem bulky. It will be better if user is having net connectiviy then load the js online (or during the installation of the gem download the js, css files in vendor/assets folder).
 
-* Strategy design pattern , to change the behaviour of plot and table object runtime.
+* Strategy design pattern , to change the behaviour of plot and table object runtime?
+
+* - If user want to write javascript code for the chart, they must be able to have option for it. It must be added into script tag.
 
 #### Why ?
 
