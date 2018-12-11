@@ -30,6 +30,10 @@ GoogleCharts specific:
 
 **How we can achieve it:**
 
-- daru-view is already able to use HighChart, HighStock, HighMap (extended the lazy_highcharts functionalities in daru-view), so when we remove the lazy_highcharts gem, our gem design should be such that at runtime(may be Strategy design pattern helps here) it switch the chart class (HighChart, HighStock, HighMap, Grantt).
+- daru-view is already able to use HighChart, HighStock, HighMap (extended the lazy_highcharts functionalities in daru-view), so when we remove the lazy_highcharts gem, our gem design should be such that at runtime(may be Template and (or Strategy) design pattern can help to generate respective JS code and class) it switch the chart class (HighChart, HighStock, HighMap, Grantt).
+
+- Html Builder class will be used in daru/view/highchart and daru/view/googlechart class (may be strategy pattern)
+
+- Util module will be used for general purpose like to make data source daru dataframe daru vector compatible for googlechart , highchart list or list of lists. 
 
 - 
