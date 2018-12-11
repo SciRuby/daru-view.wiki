@@ -32,8 +32,27 @@ GoogleCharts specific:
 
 - daru-view is already able to use HighChart, HighStock, HighMap (extended the lazy_highcharts functionalities in daru-view), so when we remove the lazy_highcharts gem, our gem design should be such that at runtime(may be Template and (or Strategy) design pattern can help to generate respective JS code and class) it switch the chart class (HighChart, HighStock, HighMap, Grantt).
 
-- Html Builder class will be used in daru/view/highchart and daru/view/googlechart class (may be strategy pattern)
+- Html Builder class will be used in daru/view/highchart and daru/view/googlechart class.
+( may be [Bridge design pattern]( https://medium.com/@dljerome/design-patterns-in-ruby-bridge-7aebb1b7bbc6
+) )
+So to choose correct html template. It will choose jsCodeGeneratore class and htmlTemplate class in initialize(jsCodeGeneratore , htmlTemplate  ) e.g.
+In class HighchartsHtmlFileBuilder => initialize(HighchartsJsCodeGeneratore , HighchartsHtmlTemplate  ) 
+Similar  things for googlecharts
 
-- Util module will be used for general purpose like to make data source daru dataframe daru vector compatible for googlechart , highchart list or list of lists. 
+- Util module will be used for general purpose for example to make data source daru dataframe daru vector compatible for googlechart , highchart list or list of lists. (may be [facade design pattern](https://medium.com/@dljerome/design-patterns-in-ruby-facade-a88e6b3949bb )) . Also IRuby notebook related code will be in Util module.
+
+Our util module should be able to create json object for data source that will be used in highcharts  googlecharts.
+For example : 
+
+If our daru vector have name 'Installation' and array '[43934, 52503, 57177, 69658, 97031, 119931, 137133, 154175]' that means in HighChart javascript our seriese will be 
+
+```
+
+{
+          name: 'Installation',
+          data: [43934, 52503, 57177, 69658, 97031, 119931, 137133, 154175]
+}
+
+```
 
 - 
