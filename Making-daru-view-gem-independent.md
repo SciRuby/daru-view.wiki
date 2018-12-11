@@ -19,14 +19,17 @@ Writing code for generating Google Charts and HighCharts Javascript code for var
 - Dependent Javascript file loader will be responsible loading dependent js in IRuby notebook and any Ruby web application framework effectively, fast and smartly(Online/Offline or lazy loading).
 
 
-HighCharts:
+HighCharts specific:
 
 - Extendable code to generate Highcharts , Highstock, Highmap, Grantt javascript chart code.
 - Checkout [road map](https://www.highcharts.com/documentation/roadmap) and understand new features to make it modular.
  
-GoogleCharts:
+GoogleCharts specific:
 
 - TODO
 
 **How we can achieve it:**
 
+- daru-view is already able to use HighChart, HighStock, HighMap (extended the lazy_highcharts functionalities in daru-view), so when we remove the lazy_highcharts gem, our gem design should be such that at runtime(may be Strategy design pattern helps here) it switch the chart class (HighChart, HighStock, HighMap, Grantt).
+
+- 
