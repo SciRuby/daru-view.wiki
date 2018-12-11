@@ -55,4 +55,16 @@ If our daru vector have name 'Installation' and array '[43934, 52503, 57177, 696
 
 ```
 
-- 
+- TODO
+
+## Skills required : 
+
+Since it is always better to solve designing problems using design pattern and [SOLID](https://en.wikipedia.org/wiki/SOLID) design principles. We must have good knowledge about when to use which design pattern and why; keeping the future modification in mind.
+
+Good links to learn design pattern : 
+
+- [Design pattern in Ruby](https://bogdanvlviv.com/posts/ruby/patterns/design-patterns-in-ruby.html)
+- Knowing or unknowingly we will be extending super class - [composite design pattern](https://medium.com/@dljerome/design-patterns-in-ruby-composite-e815a25467b5)
+- We don't want to show complex logic in GoogleChart & HighChart class - [Proxy design pattern](https://medium.com/@dljerome/design-patterns-in-ruby-proxy-48a379a3b8d3)
+- Runtime we need to select some class (like JS or css builder ) - [Strategy design pattern](https://www.tutorialspoint.com/design_pattern/strategy_pattern.htm ), [link2](https://dockyard.com/blog/2013/07/25/design-patterns-strategy-pattern)
+- Only few js code (statement) will be changed - [Template design pattern](https://dockyard.com/blog/ruby/2013/07/10/design-patterns-template-pattern)
