@@ -21,7 +21,7 @@
 
 2. I personally feel that we need more modular code such that people who understand the googlecharts, highcharts  official tutorials can use the our gem. (i.e. if in future some new features is added then our gem must be able to generate the js code for the same and work smoothly).
 
-[More detail about making daru-view gem independent](https://github.com/SciRuby/daru-view/wiki/Making-daru-view-gem-independent)
+### [More detail about making daru-view gem independent](https://github.com/SciRuby/daru-view/wiki/Making-daru-view-gem-independent)
 
 -------------------------------
 
