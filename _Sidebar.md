@@ -1,4 +1,4 @@
 * [Home](https://github.com/SciRuby/daru-view/wiki)
 * Introduction
-* * All about daru-view
-* * Why to use daru-view 
+* * [All about daru-view](https://github.com/SciRuby/daru-view/wiki/All-about-daru-view)
+* * [Why to use daru-view](https://github.com/SciRuby/daru-view/wiki/Why-to-use-daru-view-%3F)
