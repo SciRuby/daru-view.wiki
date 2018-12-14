@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/SciRuby/daru-view/wiki)
