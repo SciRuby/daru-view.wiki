@@ -15,11 +15,14 @@
 
 * - If user want to write javascript code for the chart, they must be able to have option for it. It must be added into script tag.
 
+* Custom exception handling in daru-view
+
+
 #### Why ?
 
 1. We are extending google_visualr, lazy_high_charts gems in daru-view, so why not to have our own gems, named daru-view-googlecharts, daru-view-highcharts and there we keep updating our code. Also we are not tracking the new commits on google_visualr, lazy_high_charts gems.
 
-2. I personally feel that we need more modular code such that people who understand the googlecharts, highcharts  official tutorials can use the our gem. (i.e. if in future some new features is added then our gem must be able to generate the js code for the same and work smoothly).
+2. I(Shekhar) personally feel that we need more modular code such that people who understand the googlecharts, highcharts  official tutorials can use the our gem. (i.e. if in future some new features is added then our gem must be able to generate the js code for the same and work smoothly).
 
 ### [More detail on Idea - Making daru-view gem independent](https://github.com/SciRuby/daru-view/wiki/Making-daru-view-gem-independent)
 
