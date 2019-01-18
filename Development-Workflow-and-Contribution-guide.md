@@ -85,6 +85,9 @@ While preparing your pull requests, don't forget to check your code with Rubocop
 
 [Optional] You can run rspec for all Ruby versions at once with `rake spec run all`. But remember to first have all Ruby versions installed with `ruby spec setup`.
 
+## Good links : 
+
+- [Guide to contributing to github project](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/)
 
 ## Testing
 
