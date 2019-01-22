@@ -75,6 +75,14 @@ While preparing your pull requests, don't forget to check your code with Rubocop
 
 [Optional] Install all Ruby versions which Daru currently supports with `rake spec setup`.
 
+## Debug your changes
+
+1. The standard way is writing a new spec. Means a test case where expected input and output will be checked. Now start code changes and once you are done with your changes run the `bundle exec rspec` to check whether your newly written test case(s) is passing or not.
+
+2. Another way is run `bundle console`. Now, the terminal is running using your changes and you can run your sample code to see the output.
+
+3. You can use Ruby debugger like [byebug](https://github.com/deivid-rodriguez/byebug), [pry-debugger](https://github.com/pry/debugger-pry) or other gem. Follow their README file about how to use those gems. For `byebug` we need to require it on the file where you want to use `byebug` and add `byebug` line in the class or method as breakpoint. 
+
 ## Basic Development Flow
 
 1. Create a new branch with `git checkout -b <branch_name>`.
