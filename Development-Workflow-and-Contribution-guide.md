@@ -67,6 +67,27 @@ And run the test suite (should be all green with pending tests):
 
   `bundle exec rspec`
 
+To run a specific spec file or spec : 
+
+```
+ bundle exec rspec path/to/spec/file 
+
+```
+
+e.g.
+To run whole spec file : 
+
+```
+ bundle exec rspec spec/table_spec.rb 
+
+``` 
+To run a specific test case, mention the line number of the spec
+
+```
+ bundle exec rspec spec/table_spec.rb:23
+
+``` 
+
 If you have problems installing nmatrix, please consult the [mailing list](https://groups.google.com/forum/#!forum/sciruby-dev).
 
 While preparing your pull requests, don't forget to check your code with Rubocop:
