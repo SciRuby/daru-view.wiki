@@ -30,13 +30,13 @@
 * daru-view commands
 
 * Development 
-      * [Development workflow](https://github.com/SciRuby/daru-view/wiki/Development-Workflow-and-Contribution-guide)
-      * [Adapter design pattern using in daru-view](https://github.com/SciRuby/daru-view/wiki/Understanding-daru-view-adapter-concept)
-      * [Docker Image setup](https://github.com/SciRuby/daru-view/wiki/Docker-image-setup)
-      * [Ruby data type to JS data type](https://github.com/SciRuby/daru-view/wiki/Ruby-numeric-,-string-class-and-javascript-numeric-,-string-classes)
+    * [Development workflow](https://github.com/SciRuby/daru-view/wiki/Development-Workflow-and-Contribution-guide)
+    * [Adapter design pattern using in daru-view](https://github.com/SciRuby/daru-view/wiki/Understanding-daru-view-adapter-concept)
+    * [Docker Image setup](https://github.com/SciRuby/daru-view/wiki/Docker-image-setup)
+    * [Ruby data type to JS data type](https://github.com/SciRuby/daru-view/wiki/Ruby-numeric-,-string-class-and-javascript-numeric-,-string-classes)
 * [Ideas and future plans](https://github.com/SciRuby/daru-view/wiki/Ideas)
 * Talks
-      * [Talk proposal in RailsConf 2018](https://github.com/SciRuby/daru-view/wiki/RailsConf-2018-Proposal:--An-adventure-with-Daru-on-Rails)
+    * [Talk proposal in RailsConf 2018](https://github.com/SciRuby/daru-view/wiki/RailsConf-2018-Proposal:--An-adventure-with-Daru-on-Rails)
 * [GSoC 2017](https://shekharrajak.github.io)
 * [GSoC 2018 Progress report](https://github.com/SciRuby/daru-view/wiki/GSoC-2018---Progress-Report)
   
