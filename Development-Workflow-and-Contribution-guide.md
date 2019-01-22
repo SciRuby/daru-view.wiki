@@ -83,6 +83,8 @@ While preparing your pull requests, don't forget to check your code with Rubocop
 
 3. You can use Ruby debugger like [byebug](https://github.com/deivid-rodriguez/byebug), [pry-debugger](https://github.com/pry/debugger-pry) or other gem. Follow their README file about how to use those gems. For `byebug` we need to require it on the file where you want to use `byebug` and add `byebug` line in the class or method as breakpoint. 
 
+I personally like [pry-byebug](https://github.com/deivid-rodriguez/pry-byebug). We just have to put the line `binding.pry` in the class or method, where my code changes will go through.
+
 ## Basic Development Flow
 
 1. Create a new branch with `git checkout -b <branch_name>`.
