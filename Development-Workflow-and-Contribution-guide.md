@@ -58,6 +58,7 @@ RUN apt-get update && apt-get -y install python3.6 python-pip python-dev
 
 Install [Daru](https://github.com/SciRuby/daru) dependencies : [installing-daru-development-dependencies](https://github.com/SciRuby/daru/blob/master/CONTRIBUTING.md#installing-daru-development-dependencies)
 
+Note: If you find any issue installing `rbcmzq` gem then try this once ` CPPFLAGS='-Wno-error=deprecated-declarations' gem install rbczmq -v '1.7.9'`
 
 Then install remaining dependencies:
 
