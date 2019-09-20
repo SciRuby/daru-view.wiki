@@ -38,6 +38,7 @@
 * Talks
     * [Talk proposal in RailsConf 2018](https://github.com/SciRuby/daru-view/wiki/RailsConf-2018-Proposal:--An-adventure-with-Daru-on-Rails)
     * [Beauty of JavaScript charts using daru-view](https://github.com/SciRuby/daru-view/wiki/Beauty-of-JavaScript-charts-using-daru-view)
+    * [Communicate with the 'Data' in Ruby & Ruby Web-Apps](https://github.com/SciRuby/daru-view/wiki/Communicate-with-the-'Data'-in-Ruby-&-Ruby-Web-Apps)
 * [GSoC 2017](https://shekharrajak.github.io)
 * [GSoC 2018 Progress report](https://github.com/SciRuby/daru-view/wiki/GSoC-2018---Progress-Report)
   
