@@ -41,6 +41,7 @@
     * [Communicate with the 'Data' in Ruby & Ruby Web-Apps](https://github.com/SciRuby/daru-view/wiki/Communicate-with-the-'Data'-in-Ruby-&-Ruby-Web-Apps)
     * [Data Analysis and Visualization in Ruby](https://github.com/SciRuby/daru-view/wiki/Data-Analysis-and-Visualization-in-Ruby)
     * [Our so called Powerful Future plotting gem](https://github.com/SciRuby/daru-view/wiki/Our-so-called-Powerful-Future-plotting-gem)
+    * [All-in-one interactive plotting using daru-view - ParisRB Conf 2020](https://github.com/SciRuby/daru-view/wiki/All-in-one-interactive-plotting-using-daru-view---ParisRB-Conf-2020)
 * [GSoC 2017](https://shekharrajak.github.io)
 * [GSoC 2018 Progress report](https://github.com/SciRuby/daru-view/wiki/GSoC-2018---Progress-Report)
   
