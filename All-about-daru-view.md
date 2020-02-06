@@ -18,7 +18,7 @@ for some DataFrame or Array of data, you can use `daru-view`.
 
 * `daru-view` can generate chart images to download and save.
 
-* `daru-view` adapters `googlecharts`, `highcharts` are able to geneate 3D charts as well.
+* `daru-view` adapters `googlecharts`, `highcharts` are able to generate 3D charts as well.
 
 * `Table` have some main features like pagination, search and many more to be added.It is
   designed to load large data set smoothly.
