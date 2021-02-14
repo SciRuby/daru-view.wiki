@@ -126,6 +126,10 @@ I personally like [pry-byebug](https://github.com/deivid-rodriguez/pry-byebug). 
 
   `bundle exec rspec`
 
+   Run test suite skipping the update of googleCharts and HighCharts js files:
+
+   `bundle exec rspec --tag ~local`
+
 **NOTE**: Please make sure that you place test for your file at the same level and with same itermediatary directories. For example if code file lies in `lib/xyz/abc.rb` then its corresponding test should lie in `spec/xyz/abc_spec.rb`. This is to ensure correct working of Guard.
 
 ## How daru-view is created
